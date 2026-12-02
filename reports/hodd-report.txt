@@ -1,7 +1,7 @@
 HLS Inspector Report
 Repository: findmydevice364-hub/Iptv-ru-full2
-Date UTC: 2026-12-01 02:52:39
-Commit: d49aa72fefc3252cb7552e741bf999f4b23e26b8
+Date UTC: 2026-12-02 03:18:49
+Commit: aeb98241569dbf7c0887401e6ed5e930dd526db8
 ========================================
 
 ============================================================
@@ -10,7 +10,7 @@ Commit: d49aa72fefc3252cb7552e741bf999f4b23e26b8
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
   HTTP: 503
-  Время: 1.010 сек
+  Время: 0.756 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 
@@ -20,49 +20,49 @@ Commit: d49aa72fefc3252cb7552e741bf999f4b23e26b8
 
 [ЗАПРОС] http://live-3.otcnet.ru/master.m3u8
   HTTP: 404
-  Время: 0.187 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/master.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/index.m3u8
   HTTP: 404
-  Время: 0.187 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/index.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/playlist.m3u8
   HTTP: 404
-  Время: 0.187 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/playlist.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/master.m3u
   HTTP: 404
-  Время: 0.187 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/master.m3u
 
 [ЗАПРОС] http://live-3.otcnet.ru/index.m3u
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/index.m3u
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/master.m3u8
   HTTP: 404
-  Время: 0.187 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/sportivny/master.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/index.m3u8
   HTTP: 503
-  Время: 0.187 сек
+  Время: 0.188 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/sportivny/index.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/playlist.m3u8
   HTTP: 503
-  Время: 0.187 сек
+  Время: 0.189 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/sportivny/playlist.m3u8
 
@@ -80,4 +80,4 @@ Commit: d49aa72fefc3252cb7552e741bf999f4b23e26b8
 
 ========================================
 Script exit code: 0
-Finished UTC: 2026-12-01 02:52:42
+Finished UTC: 2026-12-02 03:18:51
