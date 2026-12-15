@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-14T18:10:39+00:00",
+  "generated_at_utc": "2026-12-15T22:23:15+00:00",
   "output_dir": "Ntv/output",
-  "candidate_count": 426,
-  "http_200_count": 142,
-  "hls_count": 142,
-  "valid_hls_count": 142,
-  "master_playlist_count": 52,
-  "unique_stream_count": 385,
+  "candidate_count": 422,
+  "http_200_count": 136,
+  "hls_count": 136,
+  "valid_hls_count": 136,
+  "master_playlist_count": 50,
+  "unique_stream_count": 347,
   "orbit_offsets_requested": [
     -1,
     0,
@@ -29,7 +29,7 @@
   "counts_by_kind": {
     "channel_path": 176,
     "orbit_candidate": 160,
-    "recursive_hls_child": 90
+    "recursive_hls_child": 86
   },
   "timezone_policy": "unknown unless explicitly configured in timezone_map",
   "reports": [
