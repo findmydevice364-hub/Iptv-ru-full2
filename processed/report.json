@@ -5,7 +5,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 1.515
+    "elapsed_seconds": 1.766
   },
   {
     "source": "https://smolnp.github.io/IPTVru/IPTVru.m3u",
@@ -13,7 +13,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.164
+    "elapsed_seconds": 0.122
   },
   {
     "source": "https://raw.githubusercontent.com/RomanTheQuant/IPtv/refs/heads/main/IPTV_SHARED.m3u",
@@ -21,7 +21,7 @@
     "final_url": "https://raw.githubusercontent.com/RomanTheQuant/IPtv/refs/heads/main/IPTV_SHARED.m3u",
     "channels": 3109,
     "error": null,
-    "elapsed_seconds": 0.511
+    "elapsed_seconds": 0.19
   },
   {
     "source": "https://pastebin.com/raw/d3mDM8Tv",
@@ -29,7 +29,7 @@
     "final_url": "https://pastebin.com/raw/d3mDM8Tv",
     "channels": 186,
     "error": null,
-    "elapsed_seconds": 0.564
+    "elapsed_seconds": 0.834
   },
   {
     "source": "https://iptv.axenov.dev/mult",
@@ -37,31 +37,31 @@
     "final_url": "https://raw.githubusercontent.com/user797/Playlists/refs/heads/main/Cartoons.m3u8",
     "channels": 307,
     "error": null,
-    "elapsed_seconds": 1.519
+    "elapsed_seconds": 1.71
   },
   {
     "source": "https://iptv-org.github.io/iptv/index.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/index.m3u",
-    "channels": 11546,
+    "channels": 11530,
     "error": null,
-    "elapsed_seconds": 0.2
+    "elapsed_seconds": 0.098
   },
   {
     "source": "https://iptv-org.github.io/iptv/index.category.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/index.category.m3u",
-    "channels": 12228,
+    "channels": 12213,
     "error": null,
-    "elapsed_seconds": 0.336
+    "elapsed_seconds": 0.168
   },
   {
     "source": "https://iptv-org.github.io/iptv/index.language.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/index.language.m3u",
-    "channels": 12845,
+    "channels": 12825,
     "error": null,
-    "elapsed_seconds": 0.361
+    "elapsed_seconds": 0.226
   },
   {
     "source": "https://iptv-org.github.io/iptv/countries/ru.m3u",
@@ -69,63 +69,63 @@
     "final_url": "https://iptv-org.github.io/iptv/countries/ru.m3u",
     "channels": 452,
     "error": null,
-    "elapsed_seconds": 0.162
+    "elapsed_seconds": 0.115
   },
   {
     "source": "https://iptv-org.github.io/iptv/categories/news.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/categories/news.m3u",
-    "channels": 1079,
+    "channels": 1082,
     "error": null,
-    "elapsed_seconds": 0.134
+    "elapsed_seconds": 0.094
   },
   {
     "source": "https://iptv-org.github.io/iptv/categories/sports.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
-    "channels": 531,
+    "channels": 535,
     "error": null,
-    "elapsed_seconds": 0.079
+    "elapsed_seconds": 0.139
   },
   {
     "source": "https://iptv-org.github.io/iptv/categories/animation.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
-    "channels": 181,
+    "channels": 184,
     "error": null,
-    "elapsed_seconds": 0.063
+    "elapsed_seconds": 0.121
   },
   {
     "source": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
     "status": 200,
     "final_url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
-    "channels": 243,
+    "channels": 240,
     "error": null,
-    "elapsed_seconds": 0.068
+    "elapsed_seconds": 0.092
   },
   {
     "source": "https://ngrch.github.io/iptv/ru.m3u",
     "status": 200,
     "final_url": "https://ngrch.github.io/iptv/ru.m3u",
-    "channels": 789,
+    "channels": 797,
     "error": null,
-    "elapsed_seconds": 0.145
+    "elapsed_seconds": 0.099
   },
   {
     "source": "https://ngrch.github.io/iptv/music.m3u",
     "status": 200,
     "final_url": "https://ngrch.github.io/iptv/music.m3u",
-    "channels": 290,
+    "channels": 315,
     "error": null,
-    "elapsed_seconds": 0.109
+    "elapsed_seconds": 0.097
   },
   {
     "source": "https://ngrch.github.io/iptv/cartoons.m3u",
-    "status": 200,
-    "final_url": "https://ngrch.github.io/iptv/cartoons.m3u",
-    "channels": 376,
-    "error": null,
-    "elapsed_seconds": 0.09
+    "status": null,
+    "final_url": null,
+    "channels": 0,
+    "error": "HTTP Error 404: Not Found",
+    "elapsed_seconds": 0.151
   },
   {
     "source": "https://raw.githubusercontent.com/substanc1/iptv-russia/main/streams/ru.m3u",
@@ -133,7 +133,7 @@
     "final_url": "https://raw.githubusercontent.com/substanc1/iptv-russia/main/streams/ru.m3u",
     "channels": 536,
     "error": null,
-    "elapsed_seconds": 0.121
+    "elapsed_seconds": 0.293
   },
   {
     "source": "https://substanc1.github.io/iptv-russia/streams/ru.m3u",
@@ -141,7 +141,7 @@
     "final_url": "https://substanc1.github.io/iptv-russia/streams/ru.m3u",
     "channels": 536,
     "error": null,
-    "elapsed_seconds": 0.128
+    "elapsed_seconds": 0.168
   },
   {
     "source": "https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv.m3u",
@@ -149,7 +149,7 @@
     "final_url": "https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv.m3u",
     "channels": 842,
     "error": null,
-    "elapsed_seconds": 0.305
+    "elapsed_seconds": 0.138
   },
   {
     "source": "https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv-top.m3u",
@@ -157,7 +157,7 @@
     "final_url": "https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv-top.m3u",
     "channels": 391,
     "error": null,
-    "elapsed_seconds": 0.171
+    "elapsed_seconds": 0.108
   },
   {
     "source": "https://raw.githubusercontent.com/user797/Playlists/refs/heads/main/Cartoons.m3u8",
@@ -165,7 +165,7 @@
     "final_url": "https://raw.githubusercontent.com/user797/Playlists/refs/heads/main/Cartoons.m3u8",
     "channels": 307,
     "error": null,
-    "elapsed_seconds": 0.204
+    "elapsed_seconds": 0.088
   },
   {
     "source": "https://telekarta-tv.ru/wp-content/uploads/kids-all.m3u",
@@ -173,7 +173,7 @@
     "final_url": "https://telekarta-tv.ru/wp-content/uploads/kids-all.m3u",
     "channels": 1517,
     "error": null,
-    "elapsed_seconds": 2.382
+    "elapsed_seconds": 2.21
   },
   {
     "source": "https://smart-iptv.ru/radio.m3u",
@@ -181,7 +181,7 @@
     "final_url": "https://smart-iptv.ru/radio.m3u",
     "channels": 624,
     "error": null,
-    "elapsed_seconds": 1.275
+    "elapsed_seconds": 1.349
   },
   {
     "source": "https://loganet.vercel.app/LoganetXAll.m3u",
@@ -189,7 +189,7 @@
     "final_url": "https://loganet.vercel.app/LoganetXAll.m3u",
     "channels": 682,
     "error": null,
-    "elapsed_seconds": 0.185
+    "elapsed_seconds": 0.28
   },
   {
     "source": "https://tfrthuikijuyg.online/IPTV.m3u",
@@ -197,7 +197,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 1.212
+    "elapsed_seconds": 1.435
   },
   {
     "source": "https://satexpresstv.ru/apk/setv.m3u",
@@ -205,7 +205,7 @@
     "final_url": "https://satexpresstv.ru/apk/setv.m3u",
     "channels": 1430,
     "error": null,
-    "elapsed_seconds": 1.622
+    "elapsed_seconds": 1.873
   },
   {
     "source": "https://shamilbro.ucoz.net/TV.m3u8",
@@ -213,7 +213,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.801
+    "elapsed_seconds": 1.001
   },
   {
     "source": "https://shamilbro.ucoz.net/Wink.m3u8",
@@ -221,23 +221,23 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.856
+    "elapsed_seconds": 0.95
   },
   {
     "source": "https://goo.su/KIp3",
     "status": 200,
     "final_url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
-    "channels": 2510,
+    "channels": 2532,
     "error": null,
-    "elapsed_seconds": 1.185
+    "elapsed_seconds": 1.175
   },
   {
     "source": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
     "status": 200,
     "final_url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
-    "channels": 2510,
+    "channels": 2532,
     "error": null,
-    "elapsed_seconds": 0.206
+    "elapsed_seconds": 0.1
   },
   {
     "source": "https://polzafre.short.gy/IPTV",
@@ -245,7 +245,7 @@
     "final_url": "https://raw.githubusercontent.com/polzafre/PolzaIPTV/refs/heads/main/Polza-IPTV.m3u",
     "channels": 2,
     "error": null,
-    "elapsed_seconds": 0.442
+    "elapsed_seconds": 0.487
   },
   {
     "source": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/FILMS",
@@ -253,7 +253,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.126
+    "elapsed_seconds": 0.071
   },
   {
     "source": "https://github.com/suzukantv/IPTV/raw/refs/heads/main/SuzuSCloudFreeGedemTvNET.m3u",
@@ -261,7 +261,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.192
+    "elapsed_seconds": 0.163
   },
   {
     "source": "https://raw.githubusercontent.com/IPTVSHARED/iptv/refs/heads/main/MEDIASHARED.m3u",
@@ -269,7 +269,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.072
+    "elapsed_seconds": 0.094
   },
   {
     "source": "https://raw.githubusercontent.com/suzukantv/IPTV-FILM/refs/heads/main/mediateka.m3u",
@@ -277,7 +277,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.075
+    "elapsed_seconds": 0.077
   },
   {
     "source": "https://raw.githubusercontent.com/suzukantv/IPTV/refs/heads/main/KolobokHatNet2.m3u",
@@ -285,7 +285,7 @@
     "final_url": null,
     "channels": 0,
     "error": "HTTP Error 404: Not Found",
-    "elapsed_seconds": 0.1
+    "elapsed_seconds": 0.076
   },
   {
     "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
@@ -293,6 +293,6 @@
     "final_url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
     "channels": 2184,
     "error": null,
-    "elapsed_seconds": 0.15
+    "elapsed_seconds": 0.023
   }
 ]
