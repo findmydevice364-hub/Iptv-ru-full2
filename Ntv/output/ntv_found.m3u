@@ -1,546 +1,542 @@
 #EXTM3U
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/16/13/50/00-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/16/13/50/06-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/16/13/50/12-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/16/13/50/18-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v1a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/16/13/50/00-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/16/13/50/06-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/16/13/50/12-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/16/13/50/18-06000.ts
+https://cdn-dvr.ntv.ru//svoya_igra/tracks-v2a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn-dvr.ntv.ru/ntv0_hd/tracks-t1/mono.ts.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1920x1080 / 5430 kbps / avc1.4d4028,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1920x1080 / 5420 kbps / avc1.4d4028,mp4a.40.2]
 https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1280x720 / 2810 kbps / avc1.4d401f,mp4a.40.2]
 https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v2a1/mono.ts.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 930 kbps / avc1.4d401e,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d401e,mp4a.40.2]
 https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v3a1/mono.ts.m3u8
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/16/13/50/21-02000.webvtt
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/17/09/01/35-02000.webvtt
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/16/13/50/23-02000.webvtt
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/17/09/01/37-02000.webvtt
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/16/13/50/25-02000.webvtt
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/17/09/01/39-02000.webvtt
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/16/13/50/27-02000.webvtt
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-t1/2026/12/17/09/01/41-02000.webvtt
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/16/13/50/19-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/17/09/01/37-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/16/13/50/21-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/17/09/01/39-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/16/13/50/23-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/17/09/01/41-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/16/13/50/25-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v1a1/2026/12/17/09/01/43-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/16/13/50/17-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/17/09/01/35-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/16/13/50/19-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/17/09/01/37-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/16/13/50/21-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/17/09/01/39-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/16/13/50/23-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v2a1/2026/12/17/09/01/41-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/16/13/50/19-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/17/09/01/37-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/16/13/50/21-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/17/09/01/39-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/16/13/50/23-02000.ts
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/17/09/01/41-02000.ts
 #EXTINF:2.000,
-https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/16/13/50/25-02000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1280x720 / 2810 kbps / avc1.4d401f,mp4a.40.2]
+https://cdn-dvr.ntv.ru/ntv0_hd_multicast/tracks-v3a1/2026/12/17/09/01/43-02000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1280x720 / 2300 kbps / avc1.4d401f,mp4a.40.2]
 https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d401e,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 750 kbps / avc1.4d401e,mp4a.40.2]
 https://cdn-dvr.ntv.ru/svoya_igra/tracks-v2a1/mono.ts.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/00-06000.webvtt
+https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/18-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/06-06000.webvtt
+https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/24-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/12-06000.webvtt
+https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/30-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/18-06000.webvtt
+https://cdn.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/36-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/ntv0/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1920x1080 / 3550 kbps / avc1.4d0028,mp4a.40.2]
 https://cdn.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1280x720 / 2570 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv0/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1630 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [854x480 / 1140 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv0/tracks-v4a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 860 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/ntv0/tracks-v5a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/16/13/50/00-06000.webvtt
+https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/17/09/01/18-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/16/13/50/06-06000.webvtt
+https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/17/09/01/24-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/16/13/50/12-06000.webvtt
+https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/17/09/01/30-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/16/13/50/18-06000.webvtt
+https://cdn.ntv.ru/ntv0_hd/tracks-t1/2026/12/17/09/01/36-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/ntv0_hd/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1920x1080 / 3560 kbps / avc1.4d0028,mp4a.40.2]
 https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1280x720 / 2580 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv0_hd/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1630 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv0_hd/tracks-v3a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [854x480 / 1140 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv0_hd/tracks-v4a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/16/13/50/00-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/16/13/50/06-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 860 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/ntv0_hd/tracks-v5a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/17-06000.webvtt
+https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/35-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/23-06000.webvtt
+https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/41-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/29-06000.webvtt
+https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/47-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/35-06000.webvtt
+https://cdn.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/53-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/ntv1/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/17-06000.ts
+https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/35-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/23-06000.ts
+https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/41-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/29-06000.ts
+https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/47-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/35-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1760 kbps / avc1.4d001f,mp4a.40.2]
+https://cdn.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/53-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1710 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv1/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/17-06000.ts
+https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/35-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/23-06000.ts
+https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/41-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/29-06000.ts
+https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/47-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/35-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d001e,mp4a.40.2]
+https://cdn.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/53-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/ntv1/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/16-06000.webvtt
+https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/34-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/22-06000.webvtt
+https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/40-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/28-06000.webvtt
+https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/46-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/34-06000.webvtt
+https://cdn.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/52-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/ntv2/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/16-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/34-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/22-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/40-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/28-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/46-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/34-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/52-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1710 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv2/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/16-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/34-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/22-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/40-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/28-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/46-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/34-06000.ts
+https://cdn.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/52-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/ntv2/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/19-06000.webvtt
+https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/37-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/25-06000.webvtt
+https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/43-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/31-06000.webvtt
+https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/49-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/37-06000.webvtt
+https://cdn.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/55-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/ntv4/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/50/19-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/50/25-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/01/43-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/50/31-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/01/49-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/50/37-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/01/55-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1720 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv4/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/50/19-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/50/25-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/17/09/01/43-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/50/31-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/17/09/01/49-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/50/37-06000.ts
+https://cdn.ntv.ru/ntv4/tracks-v2a1/2026/12/17/09/01/55-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/ntv4/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/15-06000.webvtt
+https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/39-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/21-06000.webvtt
+https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/45-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/27-06000.webvtt
+https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/51-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/33-06000.webvtt
+https://cdn.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/57-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/ntv7/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/50/15-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/33-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/50/21-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/39-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/50/27-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/45-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/50/33-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/51-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1720 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/ntv7/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/50/21-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/17/09/01/39-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/50/27-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/17/09/01/45-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/50/33-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/17/09/01/51-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/50/39-06000.ts
+https://cdn.ntv.ru/ntv7/tracks-v2a1/2026/12/17/09/01/57-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/ntv7/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/16/13/50/19-06000.webvtt
+https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/17/09/01/37-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/16/13/50/25-06000.webvtt
+https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/17/09/01/43-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/16/13/50/31-06000.webvtt
+https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/17/09/01/49-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/16/13/50/37-06000.webvtt
+https://cdn.ntv.ru/th_hit/tracks-t1/2026/12/17/09/01/55-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/th_hit/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/16/13/50/13-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/16/13/50/19-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/16/13/50/25-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/17/09/01/43-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/16/13/50/31-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/16/13/50/37-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v1a1/2026/12/17/09/01/49-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1760 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/th_hit/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/16/13/50/19-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/16/13/50/25-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/17/09/01/43-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/16/13/50/31-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/17/09/01/49-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/16/13/50/37-06000.ts
+https://cdn.ntv.ru/th_hit/tracks-v2a1/2026/12/17/09/01/55-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/th_hit/tracks-v2a1/mono.m3u8
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/16/13/50/00-06000.webvtt
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/16/13/50/06-06000.webvtt
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/16/13/50/12-06000.webvtt
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/16/13/50/18-06000.webvtt
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/17/09/01/28-02000.webvtt
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/17/09/01/30-02000.webvtt
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/17/09/01/32-02000.webvtt
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-t1/2026/12/17/09/01/34-02000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/th_pravo/tracks-t1/mono.m3u8
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/16/13/49/54-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/16/13/50/00-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/16/13/50/06-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/16/13/50/12-06000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/17/09/01/28-02000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/17/09/01/30-02000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/17/09/01/32-02000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v1a1/2026/12/17/09/01/34-02000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1770 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/16/13/50/00-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/16/13/50/06-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/16/13/50/12-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/16/13/50/18-06000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/17/09/01/28-02000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/17/09/01/30-02000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/17/09/01/32-02000.ts
+#EXTINF:2.000,
+https://cdn.ntv.ru/th_pravo/tracks-v2a1/2026/12/17/09/01/34-02000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 930 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/th_pravo/tracks-v2a1/mono.m3u8
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/16/13/50/08-02000.webvtt
+https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/17/09/01/26-02000.webvtt
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/16/13/50/10-02000.webvtt
+https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/17/09/01/28-02000.webvtt
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/16/13/50/12-02000.webvtt
+https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/17/09/01/30-02000.webvtt
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/16/13/50/14-02000.webvtt
+https://cdn.ntv.ru/th_serial/tracks-t1/2026/12/17/09/01/32-02000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/th_serial/tracks-t1/mono.m3u8
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/16/13/50/08-02000.ts
+https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/17/09/01/26-02000.ts
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/16/13/50/10-02000.ts
+https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/17/09/01/28-02000.ts
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/16/13/50/12-02000.ts
+https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/17/09/01/30-02000.ts
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/16/13/50/14-02000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1680 kbps / avc1.4d001f,mp4a.40.2]
+https://cdn.ntv.ru/th_serial/tracks-v1a1/2026/12/17/09/01/32-02000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1670 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/16/13/50/10-02000.ts
+https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/17/09/01/24-02000.ts
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/16/13/50/12-02000.ts
+https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/17/09/01/26-02000.ts
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/16/13/50/14-02000.ts
+https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/17/09/01/28-02000.ts
 #EXTINF:2.000,
-https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/16/13/50/16-02000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 890 kbps / avc1.4d001e,mp4a.40.2]
+https://cdn.ntv.ru/th_serial/tracks-v2a1/2026/12/17/09/01/30-02000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 880 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/th_serial/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-t1/2026/12/16/13/50/11-06000.webvtt
+https://cdn.ntv.ru/th_style/tracks-t1/2026/12/17/09/01/35-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-t1/2026/12/16/13/50/17-06000.webvtt
+https://cdn.ntv.ru/th_style/tracks-t1/2026/12/17/09/01/41-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-t1/2026/12/16/13/50/23-06000.webvtt
+https://cdn.ntv.ru/th_style/tracks-t1/2026/12/17/09/01/47-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-t1/2026/12/16/13/50/29-06000.webvtt
+https://cdn.ntv.ru/th_style/tracks-t1/2026/12/17/09/01/53-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/th_style/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/16/13/50/11-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/17/09/01/35-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/16/13/50/17-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/17/09/01/41-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/16/13/50/23-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/17/09/01/47-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/16/13/50/29-06000.ts
-#EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/16/13/50/35-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v1a1/2026/12/17/09/01/53-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1770 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/th_style/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/16/13/50/11-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/17/09/01/29-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/16/13/50/17-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/17/09/01/35-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/16/13/50/23-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/17/09/01/41-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/16/13/50/29-06000.ts
+https://cdn.ntv.ru/th_style/tracks-v2a1/2026/12/17/09/01/47-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/th_style/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/16/13/50/07-06000.webvtt
+https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/17/09/01/25-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/16/13/50/13-06000.webvtt
+https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/17/09/01/31-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/16/13/50/19-06000.webvtt
+https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/17/09/01/37-06000.webvtt
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/16/13/50/25-06000.webvtt
+https://cdn.ntv.ru/unknown_russia/tracks-t1/2026/12/17/09/01/43-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn.ntv.ru/unknown_russia/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/16/13/50/07-06000.ts
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/16/13/50/13-06000.ts
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/16/13/50/19-06000.ts
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/16/13/50/25-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1750 kbps / avc1.4d001f,mp4a.40.2]
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/2026/12/17/09/01/43-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1710 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/16/13/50/07-06000.ts
+https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/16/13/50/13-06000.ts
+https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/16/13/50/19-06000.ts
+https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/16/13/50/25-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d001e,mp4a.40.2]
+https://cdn.ntv.ru/unknown_russia/tracks-v2a1/2026/12/17/09/01/43-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn.ntv.ru/unknown_russia/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/19-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/24-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/30-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1740x808 / 3700 kbps / avc1.4d0028]
+https://cdn.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/37-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1740x808 / 3820 kbps / avc1.4d0028]
 https://cdn.ntv.ru/vitrina/tracks-v1/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/19-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/24-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/30-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1304x606 / 1600 kbps / avc1.4d001f]
+https://cdn.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/37-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1304x606 / 1680 kbps / avc1.4d001f]
 https://cdn.ntv.ru/vitrina/tracks-v2/mono.m3u8
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/12-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/18-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/24-06000.ts
+https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/30-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [870x404 / 1070 kbps / avc1.4d001e]
+https://cdn.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/43-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [870x404 / 1110 kbps / avc1.4d001e]
 https://cdn.ntv.ru/vitrina/tracks-v3/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/00-06000.webvtt
+https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/18-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/06-06000.webvtt
+https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/24-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/12-06000.webvtt
+https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/30-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/16/13/50/18-06000.webvtt
+https://cdn2.ntv.ru/ntv0/tracks-t1/2026/12/17/09/01/36-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/ntv0/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/00-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/06-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v1a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1920x1080 / 3550 kbps / avc1.4d0028,mp4a.40.2]
 https://cdn2.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/00-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/06-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v2a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1280x720 / 2570 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv0/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/00-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/06-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v3a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1630 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/00-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/06-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v4a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [854x480 / 1140 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv0/tracks-v4a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/00-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/18-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/06-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/24-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/30-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/ntv0/tracks-v5a1/2026/12/17/09/01/36-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 860 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/ntv0/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной
@@ -556,123 +552,123 @@ https://cdn2.ntv.ru/ntv0_hd/tracks-v4a1/mono.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 860 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/ntv0_hd/tracks-v5a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/17-06000.webvtt
+https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/35-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/23-06000.webvtt
+https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/41-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/29-06000.webvtt
+https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/47-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/16/13/50/35-06000.webvtt
+https://cdn2.ntv.ru/ntv1/tracks-t1/2026/12/17/09/01/53-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/ntv1/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/17-06000.ts
+https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/35-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/23-06000.ts
+https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/41-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/29-06000.ts
+https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/47-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/16/13/50/35-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1760 kbps / avc1.4d001f,mp4a.40.2]
+https://cdn2.ntv.ru/ntv1/tracks-v1a1/2026/12/17/09/01/53-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1710 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv1/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/17-06000.ts
+https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/35-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/23-06000.ts
+https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/41-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/29-06000.ts
+https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/47-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/16/13/50/35-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d001e,mp4a.40.2]
+https://cdn2.ntv.ru/ntv1/tracks-v2a1/2026/12/17/09/01/53-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/ntv1/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/16-06000.webvtt
+https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/34-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/22-06000.webvtt
+https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/40-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/28-06000.webvtt
+https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/46-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/16/13/50/34-06000.webvtt
+https://cdn2.ntv.ru/ntv2/tracks-t1/2026/12/17/09/01/52-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/ntv2/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/16-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/34-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/22-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/40-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/28-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/46-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/16/13/50/34-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v1a1/2026/12/17/09/01/52-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1710 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv2/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/16-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/34-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/22-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/40-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/28-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/46-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/16/13/50/34-06000.ts
+https://cdn2.ntv.ru/ntv2/tracks-v2a1/2026/12/17/09/01/52-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/ntv2/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/19-06000.webvtt
+https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/37-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/25-06000.webvtt
+https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/43-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/31-06000.webvtt
+https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/49-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/16/13/50/37-06000.webvtt
+https://cdn2.ntv.ru/ntv4/tracks-t1/2026/12/17/09/01/55-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/ntv4/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/42/19-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/00/25-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/42/25-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/00/31-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/42/31-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/00/37-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/16/13/42/37-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v1a1/2026/12/17/09/00/43-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1720 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv4/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/46/07-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/17/08/58/55-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/46/13-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/17/08/59/01-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/46/19-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/17/08/59/07-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/16/13/46/25-06000.ts
+https://cdn2.ntv.ru/ntv4/tracks-v2a1/2026/12/17/08/59/13-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/ntv4/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/15-06000.webvtt
+https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/39-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/21-06000.webvtt
+https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/45-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/27-06000.webvtt
+https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/51-06000.webvtt
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/16/13/50/33-06000.webvtt
+https://cdn2.ntv.ru/ntv7/tracks-t1/2026/12/17/09/01/57-06000.webvtt
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/ntv7/tracks-t1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/42/21-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/33-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/42/27-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/39-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/42/33-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/45-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/16/13/42/39-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v1a1/2026/12/17/09/01/51-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1720 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/ntv7/tracks-v1a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/34/09-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/17/08/51/09-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/34/15-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/17/08/51/15-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/34/21-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/17/08/51/21-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/16/13/34/27-06000.ts
+https://cdn2.ntv.ru/ntv7/tracks-v2a1/2026/12/17/08/51/27-06000.ts
 #EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/ntv7/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной
@@ -689,9 +685,9 @@ https://cdn2.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
 https://cdn2.ntv.ru/th_pravo/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/th_serial/tracks-t1/mono.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1680 kbps / avc1.4d001f,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1670 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 890 kbps / avc1.4d001e,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 880 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/th_serial/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/th_style/tracks-t1/mono.m3u8
@@ -701,37 +697,37 @@ https://cdn2.ntv.ru/th_style/tracks-v1a1/mono.m3u8
 https://cdn2.ntv.ru/th_style/tracks-v2a1/mono.m3u8
 #EXTINF:-1 group-title="НТВ",НТВ — основной
 https://cdn2.ntv.ru/unknown_russia/tracks-t1/mono.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1750 kbps / avc1.4d001f,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1024x576 / 1710 kbps / avc1.4d001f,mp4a.40.2]
 https://cdn2.ntv.ru/unknown_russia/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 920 kbps / avc1.4d001e,mp4a.40.2]
+#EXTINF:-1 group-title="НТВ",НТВ — основной [640x360 / 900 kbps / avc1.4d001e,mp4a.40.2]
 https://cdn2.ntv.ru/unknown_russia/tracks-v2a1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/19-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/24-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/16/13/50/30-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1740x808 / 3700 kbps / avc1.4d0028]
+https://cdn2.ntv.ru/vitrina/tracks-v1/2026/12/17/09/01/37-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1740x808 / 3820 kbps / avc1.4d0028]
 https://cdn2.ntv.ru/vitrina/tracks-v1/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/19-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/24-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/16/13/50/30-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [1304x606 / 1600 kbps / avc1.4d001f]
+https://cdn2.ntv.ru/vitrina/tracks-v2/2026/12/17/09/01/37-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [1304x606 / 1680 kbps / avc1.4d001f]
 https://cdn2.ntv.ru/vitrina/tracks-v2/mono.m3u8
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/12-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/25-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/18-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/31-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/24-06000.ts
+https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/37-06000.ts
 #EXTINF:6.000,
-https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/16/13/50/30-06000.ts
-#EXTINF:-1 group-title="НТВ",НТВ — основной [870x404 / 1070 kbps / avc1.4d001e]
+https://cdn2.ntv.ru/vitrina/tracks-v3/2026/12/17/09/01/43-06000.ts
+#EXTINF:-1 group-title="НТВ",НТВ — основной [870x404 / 1110 kbps / avc1.4d001e]
 https://cdn2.ntv.ru/vitrina/tracks-v3/mono.m3u8
