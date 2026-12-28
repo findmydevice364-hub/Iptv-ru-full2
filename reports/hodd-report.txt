@@ -1,7 +1,7 @@
 HLS Inspector Report
 Repository: findmydevice364-hub/Iptv-ru-full2
-Date UTC: 2026-12-27 22:33:50
-Commit: 109ffaeef7d161ac909e2e9852205e70f625a238
+Date UTC: 2026-12-28 07:10:47
+Commit: 7b287d0451179c23699d97d424c070a7d9a51e4a
 ========================================
 
 ============================================================
@@ -9,10 +9,20 @@ Commit: 109ffaeef7d161ac909e2e9852205e70f625a238
 ============================================================
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
-  HTTP: 503
-  Время: 0.615 сек
-  Content-Type: -
+  HTTP: 200
+  Время: 0.850 сек
+  Content-Type: application/vnd.apple.mpegurl
   Конечный URL: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
+
+========== МЕДИА-ПЛЕЙЛИСТ ==========
+URL: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
+Сегментов: 4
+Target duration: 6
+Live: True
+ENDLIST: False
+  Сегмент 1: http://live-3.otcnet.ru/sportivny/tracks-v1a1/2026/12/28/07/10/21-06000.ts (6.0 сек)
+  Сегмент 3: http://live-3.otcnet.ru/sportivny/tracks-v1a1/2026/12/28/07/10/33-06000.ts (6.0 сек)
+  Сегмент 4: http://live-3.otcnet.ru/sportivny/tracks-v1a1/2026/12/28/07/10/39-06000.ts (6.0 сек)
 
 ============================================================
 2. ПОИСК МАСТЕРА НА ЭТОМ ЖЕ УЗЛЕ
@@ -20,64 +30,173 @@ Commit: 109ffaeef7d161ac909e2e9852205e70f625a238
 
 [ЗАПРОС] http://live-3.otcnet.ru/master.m3u8
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.195 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/master.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/index.m3u8
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.196 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/index.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/playlist.m3u8
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.195 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/playlist.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/master.m3u
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.196 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/master.m3u
 
 [ЗАПРОС] http://live-3.otcnet.ru/index.m3u
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.195 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/index.m3u
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/master.m3u8
   HTTP: 404
-  Время: 0.186 сек
+  Время: 0.195 сек
   Content-Type: -
   Конечный URL: http://live-3.otcnet.ru/sportivny/master.m3u8
 
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/index.m3u8
-  HTTP: 503
-  Время: 0.186 сек
-  Content-Type: -
+  HTTP: 200
+  Время: 0.196 сек
+  Content-Type: application/vnd.apple.mpegurl
   Конечный URL: http://live-3.otcnet.ru/sportivny/index.m3u8
 
+[МАСТЕР НАЙДЕН] http://live-3.otcnet.ru/sportivny/index.m3u8
+
+[ЗАПРОС] http://live-3.otcnet.ru/sportivny/index.m3u8
+  HTTP: 200
+  Время: 0.196 сек
+  Content-Type: application/vnd.apple.mpegurl
+  Конечный URL: http://live-3.otcnet.ru/sportivny/index.m3u8
+
+========== МАСТЕР-ПЛЕЙЛИСТ ==========
+URL: http://live-3.otcnet.ru/sportivny/index.m3u8
+Количество вариантов: 3
+
+Вариант #1
+  URL: http://live-3.otcnet.ru/sportivny/tracks-v3a1/mono.ts.m3u8
+  Bandwidth: 1320000
+  Average bandwidth: 1060000
+  Разрешение: (640, 360)
+  Кодеки: avc1.4d401f,mp4a.40.2
+  FPS: 25.0
+
+[ЗАПРОС] http://live-3.otcnet.ru/sportivny/tracks-v3a1/mono.ts.m3u8
+  HTTP: 200
+  Время: 0.196 сек
+  Content-Type: application/vnd.apple.mpegurl
+  Конечный URL: http://live-3.otcnet.ru/sportivny/tracks-v3a1/mono.ts.m3u8
+
+========== МЕДИА-ПЛЕЙЛИСТ ==========
+URL: http://live-3.otcnet.ru/sportivny/tracks-v3a1/mono.ts.m3u8
+Сегментов: 4
+Target duration: 6
+Live: True
+ENDLIST: False
+  Сегмент 1: http://live-3.otcnet.ru/sportivny/tracks-v3a1/2026/12/28/07/10/21-06000.ts (6.0 сек)
+  Сегмент 3: http://live-3.otcnet.ru/sportivny/tracks-v3a1/2026/12/28/07/10/33-06000.ts (6.0 сек)
+  Сегмент 4: http://live-3.otcnet.ru/sportivny/tracks-v3a1/2026/12/28/07/10/39-06000.ts (6.0 сек)
+
+Вариант #2
+  URL: http://live-3.otcnet.ru/sportivny/tracks-v2a1/mono.ts.m3u8
+  Bandwidth: 3740000
+  Average bandwidth: 3000000
+  Разрешение: (1280, 720)
+  Кодеки: avc1.4d401f,mp4a.40.2
+  FPS: 25.0
+
+[ЗАПРОС] http://live-3.otcnet.ru/sportivny/tracks-v2a1/mono.ts.m3u8
+  HTTP: 200
+  Время: 0.200 сек
+  Content-Type: application/vnd.apple.mpegurl
+  Конечный URL: http://live-3.otcnet.ru/sportivny/tracks-v2a1/mono.ts.m3u8
+
+========== МЕДИА-ПЛЕЙЛИСТ ==========
+URL: http://live-3.otcnet.ru/sportivny/tracks-v2a1/mono.ts.m3u8
+Сегментов: 4
+Target duration: 6
+Live: True
+ENDLIST: False
+  Сегмент 1: http://live-3.otcnet.ru/sportivny/tracks-v2a1/2026/12/28/07/10/21-06000.ts (6.0 сек)
+  Сегмент 3: http://live-3.otcnet.ru/sportivny/tracks-v2a1/2026/12/28/07/10/33-06000.ts (6.0 сек)
+  Сегмент 4: http://live-3.otcnet.ru/sportivny/tracks-v2a1/2026/12/28/07/10/39-06000.ts (6.0 сек)
+
+Вариант #3
+  URL: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
+  Bandwidth: 4880000
+  Average bandwidth: 3920000
+  Разрешение: (1920, 1080)
+  Кодеки: avc1.4d401f,mp4a.40.2
+  FPS: 25.0
+
 [ЗАПРОС] http://live-3.otcnet.ru/sportivny/playlist.m3u8
-  HTTP: 503
-  Время: 0.186 сек
-  Content-Type: -
+  HTTP: 200
+  Время: 0.196 сек
+  Content-Type: application/vnd.apple.mpegurl
   Конечный URL: http://live-3.otcnet.ru/sportivny/playlist.m3u8
+
+[МАСТЕР НАЙДЕН] http://live-3.otcnet.ru/sportivny/playlist.m3u8
+
+[ЗАПРОС] http://live-3.otcnet.ru/sportivny/playlist.m3u8
+  HTTP: 200
+  Время: 0.198 сек
+  Content-Type: application/vnd.apple.mpegurl
+  Конечный URL: http://live-3.otcnet.ru/sportivny/playlist.m3u8
+
+========== МАСТЕР-ПЛЕЙЛИСТ ==========
+URL: http://live-3.otcnet.ru/sportivny/playlist.m3u8
+Количество вариантов: 3
+
+Вариант #1
+  URL: http://live-3.otcnet.ru/sportivny/tracks-v3a1/mono.ts.m3u8
+  Bandwidth: 1320000
+  Average bandwidth: 1060000
+  Разрешение: (640, 360)
+  Кодеки: avc1.4d401f,mp4a.40.2
+  FPS: 25.0
+
+Вариант #2
+  URL: http://live-3.otcnet.ru/sportivny/tracks-v2a1/mono.ts.m3u8
+  Bandwidth: 3740000
+  Average bandwidth: 3000000
+  Разрешение: (1280, 720)
+  Кодеки: avc1.4d401f,mp4a.40.2
+  FPS: 25.0
+
+Вариант #3
+  URL: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
+  Bandwidth: 4880000
+  Average bandwidth: 3920000
+  Разрешение: (1920, 1080)
+  Кодеки: avc1.4d401f,mp4a.40.2
+  FPS: 25.0
 
 ============================================================
 3. ИТОГОВЫЙ ОТЧЁТ
 ============================================================
 
 Найденные мастер-плейлисты:
+  http://live-3.otcnet.ru/sportivny/index.m3u8
+  http://live-3.otcnet.ru/sportivny/playlist.m3u8
 
 Найденные медиаплейлисты:
+  http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
+  http://live-3.otcnet.ru/sportivny/tracks-v2a1/mono.ts.m3u8
+  http://live-3.otcnet.ru/sportivny/tracks-v3a1/mono.ts.m3u8
 
-Всего мастеров: 0
-Всего медиаплейлистов: 0
+Всего мастеров: 2
+Всего медиаплейлистов: 3
 Проверка завершена.
 
 ========================================
 Script exit code: 0
-Finished UTC: 2026-12-27 22:33:53
+Finished UTC: 2026-12-28 07:10:51
